@@ -1,5 +1,5 @@
 # Stage 1: Build the React app
-FROM node:alpine AS build
+FROM node:latest AS build
 WORKDIR /app
 
 # Copy only package.json and package-lock.json
